@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Remix: Remix: work it!",
+  "description": "An anime-inspired fitness \u0026 study RPG habit tracker featuring interactive avatar dress-up, bosses to fight, and AI-powered step \u0026 webcam-based focus detection.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

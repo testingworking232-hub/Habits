@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "userProfile": {
+      "title": "UserProfile",
+      "description": "User statistics and state representation",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "level": { "type": "number" },
+        "xp": { "type": "number" },
+        "coins": { "type": "number" },
+        "equippedItems": { "type": "array" },
+        "ownedItems": { "type": "array" },
+        "lastLoginDate": { "type": "string" },
+        "characterColor": { "type": "string" },
+        "bio": { "type": "string" },
+        "runwayVotes": { "type": "number" }
+      },
+      "required": ["uid", "level", "xp", "coins"]
+    },
+    "habits": {
+      "title": "Habits",
+      "description": "Daily tracking and streak info",
+      "type": "object",
+      "properties": {
+        "habitId": { "type": "string" },
+        "streak": { "type": "number" },
+        "lastCompleted": { "type": "string" }
+      },
+      "required": ["habitId"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "userProfile",
+      "description": "Root collection for user profiles"
+    },
+    "/users/{userId}/habits/{habitId}": {
+      "schema": "habits",
+      "description": "Subcollection under users to track individual habit details like streaks"
+    }
+  }
+}
